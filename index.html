@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>LogicForLife</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- Chart.js -->
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+    <link rel="stylesheet" href="LogicForLife/frontend/style.css">
+</head>
+
+<body>
+
+    <div class="container">
+
+        <h1>Logic For Life</h1>
+        <p class="subtitle">Functional Intelligence for Everyday Decisions</p>
+
+        <div class="grid">
+
+            <!-- ================= TRUTHLENS ================= -->
+            <div class="card">
+                <h2>TruthLens</h2>
+
+                <textarea id="truthInput" placeholder="Paste news or message text..."></textarea>
+
+                <button onclick="checkTruth()">Analyze Truth</button>
+
+                <div class="ring-container">
+                    <canvas id="truthChart"></canvas>
+                </div>
+
+                <div class="explain" id="truthExplain"></div>
+            </div>
+
+            <!-- ================= FAIRSPLIT ================= -->
+            <div class="card">
+                <h2>FairSplit</h2>
+
+                <input type="text" id="incomeInput" placeholder="Enter incomes (e.g. 20000,15000,10000)">
+
+                <input type="number" id="expenseInput" placeholder="Enter total expense">
+
+                <button onclick="fairSplit()">Calculate Fair Share</button>
+
+                <div class="ring-container">
+                    <canvas id="fairnessRing"></canvas>
+                </div>
+
+                <div class="chart-container">
+                    <canvas id="pieChart"></canvas>
+                </div>
+
+                <div class="explain" id="fairExplain"></div>
+            </div>
+
+            <!-- ================= DECISION HELPER ================= -->
+            <div class="card">
+                <h2>Decision Helper</h2>
+
+                <input type="number" id="prosScore" placeholder="Pros Score (1-10)">
+
+                <input type="number" id="consScore" placeholder="Cons Score (1-10)">
+
+                <input type="number" id="riskScore" placeholder="Risk Level (1-10)">
+
+                <button onclick="analyzeDecision()">Analyze Decision</button>
+
+                <div class="ring-container">
+                    <canvas id="decisionRing"></canvas>
+                </div>
+
+                <div class="explain" id="decisionExplain"></div>
+            </div>
+
+            <!-- ================= SMART RATION ================= -->
+            <div class="card">
+                <h2>Smart Ration Planner</h2>
+
+                <input type="number" id="budget" placeholder="Monthly Budget">
+
+                <input type="number" id="familySize" placeholder="Family Size">
+
+                <button onclick="calculateRation()">Generate Plan</button>
+
+                <div class="ring-container">
+                    <canvas id="rationRing"></canvas>
+                </div>
+
+                <div class="explain" id="rationExplain"></div>
+            </div>
+
+        </div>
+
+    </div>
+
+    <script src="LogicForLife\frontend\script.js"></script>
+</body>
+
+</html>
